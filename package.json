@@ -1,0 +1,13 @@
+{
+  "name": "taekwondo-nice-character-growth",
+  "version": "0.3.0",
+  "private": true,
+  "description": "태권도 나이스 교육활동·학부모 성장앨범 시제품",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/core.test.cjs tests/activities.test.cjs tests/family.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
