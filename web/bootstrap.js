@@ -1,2 +1,3 @@
-/* Install schema-compatible educational activities before loading app state. */
+/* Install schema-compatible extensions before loading app state. */
 NiceActivities.install(NiceCore);
+NiceSurveys.install(NiceCore);
