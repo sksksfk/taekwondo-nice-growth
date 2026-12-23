@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Taekwon Yap Taekwondo | Busan One-Day Class &amp; Training</title>
+  <meta name="description" content="Authentic Taekwondo experience in Sajik-dong, Dongnae-gu, Busan. Led by 8th Dan Grandmaster Seo Bo-cheon (English-friendly). Book a 1-hour trial class." />
+  <style>
+    :root {
+      --navy: #0f1c2e;
+      --navy-soft: #1a2d47;
+      --gold: #eab308;
+      --gold-soft: #fef9c3;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #fff;
+      padding: 56px 20px 48px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(234, 179, 8, 0.16);
+      color: #fde047;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: #cbd5e1;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--gold); color: var(--navy); }
+    .btn-outline { border: 1.5px solid #94a3b8; color: #fff; }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 16px;
+      padding-left: 12px;
+      border-left: 4px solid var(--gold);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(15, 28, 46, 0.04);
+    }
+    .price-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 36px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (max-width: 680px) {
+      .price-box { grid-template-columns: 1fr; }
+    }
+    .price-tag {
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.1;
+      margin: 6px 0;
+    }
+    .list { list-style: none; }
+    .list li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      font-size: 15px;
+    }
+    .list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 800;
+    }
+    .dark-list li { color: #e2e8f0; }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-label { color: var(--muted); font-weight: 600; min-width: 110px; }
+    .info-value { text-align: right; font-weight: 600; }
+    .info-value a { color: var(--navy); text-decoration: underline; }
+    .note {
+      background: var(--gold-soft);
+      border: 1px solid #fde047;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #713f12;
+      margin-top: 16px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .ko-sub { color: var(--muted); font-size: 13px; font-weight: 500; display: block; margin-top: 2px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="badge">Busan · Sajik-dong · English-Friendly Dojang</div>
+    <h1>Global Taekwon Yap <span>Taekwondo</span></h1>
+    <p>
+      Experience authentic Korean Taekwondo in Busan with an <strong>8th Dan Master</strong>.
+      One-day trial classes and tailored training for travelers, expats, families, and beginners.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:sportsn@naver.com?subject=Taekwondo%20Trial%20Class%20Inquiry">Book via Email</a>
+      <a class="btn btn-outline" href="tel:+821099775002">Call / SMS +82 10-9977-5002</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">One-Day Trial Class (Foreigners &amp; Internationals)</h2>
+    <section class="price-box">
+      <div>
+        <div style="color:#fde047;font-weight:700;font-size:14px;letter-spacing:0.5px;">TRIAL EXPERIENCE</div>
+        <div class="price-tag">50,000 KRW <span style="font-size:16px;color:#cbd5e1;font-weight:500;">/ 1 Hour</span></div>
+        <p style="color:#cbd5e1;font-size:14px;margin-top:8px;">
+          Advance reservation is required (please book at least 1 week ahead). Flexible schedule arranged directly with the Master.
+        </p>
+      </div>
+      <ul class="list dark-list">
+        <li>Poomsae (Traditional Forms)</li>
+        <li>Dynamic Kicking Drills</li>
+        <li>Practical Self-Defense</li>
+        <li>Fitness &amp; Stamina Training</li>
+        <li>Character Building (Insong)</li>
+      </ul>
+    </section>
+
+    <h2 class="section-title">Why Train With Us</h2>
+    <section class="grid">
+      <div class="card">
+        <h3 style="margin-bottom:8px;color:var(--navy);">8th Dan Master Instruction</h3>
+        <p style="font-size:14px;color:var(--muted);">
+          Led directly by Grandmaster <strong>Seo Bo-cheon</strong> (8th Dan Black Belt), with 15+ years of inclusive community sports and senior Taekwondo leadership in Busan.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:8px;color:var(--navy);">English-Friendly Classes</h3>
+        <p style="font-size:14px;color:var(--muted);">
+          Featured on <strong>Busan English Broadcasting (BeFM)</strong>. Certified in English Teaching &amp; TAGLISH (English + Taekwondo) so international students feel right at home.
+        </p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:8px;color:var(--navy);">All Levels Welcome</h3>
+        <p style="font-size:14px;color:var(--muted);">
+          From first-time visitors trying Taekwondo for a day to expats, adults, and families seeking regular training. Custom schedules available upon consultation.
+        </p>
+      </div>
+    </section>
+
+    <h2 class="section-title">Location, Hours &amp; Contact</h2>
+    <section class="card" style="margin-bottom:28px;">
+      <div class="info-row">
+        <span class="info-label">Dojang Name</span>
+        <span class="info-value">Global Taekwon Yap Taekwondo <span class="ko-sub">글로벌태권얍 태권도장</span></span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Address</span>
+        <span class="info-value">
+          <a href="https://maps.google.com/?cid=7835556420251260909&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">
+            43-1 Sajik-dong, Dongnae-gu, Busan, South Korea
+          </a>
+          <span class="ko-sub">부산광역시 동래구 사직동 43-1 (near Sajik Baseball Stadium)</span>
+        </span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Regular Hours</span>
+        <span class="info-value">Mon–Fri 1:00 PM – 10:00 PM <span class="ko-sub">Weekend classes by advance consultation</span></span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Mobile / SMS</span>
+        <span class="info-value"><a href="tel:+821099775002">+82 10-9977-5002</a></span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Dojang Phone</span>
+        <span class="info-value"><a href="tel:+82515026006">+82 51-502-6006</a></span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Email</span>
+        <span class="info-value"><a href="mailto:sportsn@naver.com">sportsn@naver.com</a></span>
+      </div>
+      <div class="note">
+        <strong>How to Book:</strong> Send an email or SMS with your preferred date, time, group size, and Taekwondo experience level (beginner/experienced). Advance booking (1 week ahead) is recommended.
+      </div>
+    </section>
+
+    <footer class="footer">
+      © Global Taekwon Yap Taekwondo (글로벌태권얍 태권도장) · Sajik-dong, Dongnae-gu, Busan, Korea
+    </footer>
+  </main>
+</body>
+</html>
